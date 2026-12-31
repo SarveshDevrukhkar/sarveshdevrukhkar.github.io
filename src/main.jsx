@@ -8,6 +8,7 @@ import App from "./App.jsx";
 import About from "./pages/about/About.jsx";
 import Navbar from "./components/navbar/Navbar.jsx";
 import Project from "./pages/project/Project.jsx";
+import Worst from "./pages/worst/Worst.jsx"
 import PageNotFound from "./components/PageNotFound.jsx";
 
 /**
@@ -22,6 +23,7 @@ createRoot(document.getElementById("root")).render(
 				<Route path="/" element={<App />} />
 				<Route path="/about" element={<About />} />
 				<Route path="/project" element={<Project />} />
+				<Route path="/worst" element={<Worst />} />
 				<Route path="*" element={<PageNotFound />} />
 			</Routes>
 		</BrowserRouter>
